@@ -1,0 +1,11 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "pvphqtiers:font/tiers.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": ["\uE7A0\uE7A1\uE7A2\uE7A3\uE7A4\uE7A5\uE7A6\uE7A7\uE7A8\uE7A9\uE7AA"]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.pvphqtiers.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["EntityRendererMixin", "PlayerEntityRendererMixin", "PlayerListHudMixin", "ChatHudMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

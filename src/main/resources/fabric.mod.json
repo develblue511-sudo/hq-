@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "pvphqtiers",
+  "version": "${version}",
+  "name": "PvPHQ Tier Tagger",
+  "description": "Unofficial client-side PvPHQ tier tags for nametags, tab list and chat.",
+  "environment": "client",
+  "icon": "assets/pvphqtiers/icon.png",
+  "entrypoints": { "client": ["dev.pvphqtiers.PvpHqTiers"] },
+  "mixins": ["pvphqtiers.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
